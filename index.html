@@ -67,6 +67,11 @@
                     align-items: baseline;
                 }
             }
+            @media (min-width: 64rem) {
+                #hero p.subtitle {
+                    font-size: clamp(1.1875rem, 0.572115rem + 0.961538vw, 1.4375rem);
+                }
+            }
         </style>
     </head>
 
@@ -353,7 +358,7 @@
                         </h1>
                         <!-- Υπότιτλος (Subtitle) -->
                         <p
-                            class="subtitle text-[clamp(1rem,0.7967rem+0.9036vw,1.375rem)] lg:text-[clamp(1.1875rem,0.4183rem+1.2019vw,1.5rem)] font-semibold tracking-[-0.02em] lg:indent-2.5 text-[#151516]"
+                            class="subtitle text-[clamp(1rem,0.7967rem+0.9036vw,1.375rem)] font-semibold tracking-[-0.02em] lg:indent-2.5 text-[#151516]"
                         >
                             B2B SaaS &amp; Platforms
                             <span class="px-2">·</span>
